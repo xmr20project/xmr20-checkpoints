@@ -2,8 +2,18 @@
  "network": "mainnet",
  "every": 720,
  "depth": 25,
- "latest": 3834720,
+ "latest": 3835440,
  "checkpoints": [
+  {
+   "height": 3835440,
+   "blockHash": "4bb6357bd413339edcc1358ef6edd4998caf772717f94e93171c182d65031e3a",
+   "records": 44,
+   "listHash": "e7b38e701060f4a8459efcd74ac75f82fce0bc98336fb90654f3d7157bec4fe6",
+   "anchorTx": "5d4a032be40df3746bc25ea190442d32809aee567a2eeb54acef2c850c69da29",
+   "postedAt": "2026-12-25T06:08:08.835Z",
+   "anchorBlock": 3835468,
+   "checkedOn": "https://xmr-node.cakewallet.com:18081"
+  },
   {
    "height": 3834720,
    "blockHash": "6f605096fc458f1cd52c2ae248e8d4c80fbca8871db05c70be7739fc43e62fda",
